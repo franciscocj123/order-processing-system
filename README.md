@@ -27,13 +27,13 @@ The initial design includes two flowcharts:
 
 Provides a high-level overview of the system's inputs, processes, data storage, and outputs.
 
-![System Flowchart](system-flowchart.svg)
+![System Flowchart](SystemFlowchart.drawio.svg)
 
 ### Program Flowchart
 
 Illustrates the program's logic, including customer data validation, order processing, and decision-making.
 
-![Program Flowchart](program-flowchart.svg)
+![Program Flowchart](ProgramFlowchart.drawio.svg)
 
 ## Project Status
 
